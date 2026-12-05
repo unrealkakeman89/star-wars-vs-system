@@ -348,3 +348,408 @@
 
 **Chapter status: APPROVED.**
 
+## 300. General
+
+**300.1** Star Wars VS. System has four card types: **Character, Gear, Locale, and Shift**. Each has distinct rules for how it is played and functions.
+
+**300.2** Cards and objects may possess characteristics or qualities determined by their position, printed icons, version, or other game information. Effects and modifiers may grant, remove, or change these under the applicable rules (see Section 701).
+
+## 301. Characters
+
+**301.1** Character cards have Royal Violet frames and applicable team affiliation information. A Character with no printed team affiliation is unaffiliated.
+
+**301.2** A player may recruit a Character only during their own Recruit Step while the Matrix is empty (Rule 404).
+
+**301.3** Recruiting a Character follows the applicable procedures for playing effects (Section 505).
+
+**301.4** A recruited Character card enters the Matrix to represent its recruit effect. When that effect successfully resolves, the Character enters play in its controller's Front or Support Row as permitted. It becomes an object with the Character type (Rule 508.3).
+
+**301.4a** Characters enter the **Battlefield** by default. **Concealed** Characters enter the **Shadows**. **Concealed—Optional** Characters may enter either area, at their controller's choice before entry. These keyword mechanics will be examined in Section 707.
+
+**301.5** Characters are Unique unless they have the **Unit** version or another rule or effect provides otherwise (Section 705). Uniqueness uses card *name*, not character identity.
+
+## 302. Gear
+
+**302.1** Gear cards have Slate Blue frames and the Gear type. Gear encompasses equipment, weapons, armor, **personal starships**, and other objects used by Characters.
+
+**302.2** A player may recruit Gear only during their own Recruit Step while the Matrix is empty (Rule 404).
+
+**302.3** Recruiting Gear follows the general procedures for playing effects (Section 505) and the additional attachment requirements below.
+
+**302.3a** Gear can attach only to a legal Character. Unless specified otherwise, the target must be **on the Battlefield**, **not Stunned**, **controlled by the recruiting player**, below the applicable Gear capacity limit, and eligible under any further restrictions.
+
+**302.3b** A Character may have **only one Gear card attached by default**. An effect may change this limit.
+
+**302.3c** Recruiting Gear is targeted. Its target is selected when recruitment is announced; an ineligible Character cannot be selected.
+
+**302.4** A recruited Gear card is placed on the Matrix to represent its recruit effect. When that effect successfully resolves, Gear enters play attached to its target and becomes an object with the Gear type (Rule 508.3).
+
+**302.5** While the equipped Character is Stunned, the text of attached Gear is inactive and is treated as absent until the Character is no longer Stunned.
+
+**302.6** When a Character leaves play, all Gear attached to it goes to the Gear owner's Recovery Bay. Attached Gear also goes to its owner's Recovery Bay when the Character moves between Battlefield and Shadows, unless otherwise specified. Moving Gear this way is not **Defeating** the Gear.
+
+**302.7** Gear is not Unique by default, although an individual Gear card may specify Unique.
+
+**302.8** If an effect would put Gear directly into play attached to a Character, all normal attachment restrictions still apply. Gear that cannot legally attach does not enter play and remains in its previous zone.
+
+## 303. Locales
+
+**303.1** Locale cards have Emerald frames and the Locale type. They represent places, installations, **capital ships**, and other strategic locations.
+
+**303.2** A Locale can be flipped face up only while in its controller's Asset Row. A face-up Locale gains the Locale type in addition to the Asset type.
+
+**303.3** Flipping a Locale face up does **not** use the Matrix. It remains a game action requiring Priority and satisfaction of all applicable requirements (Rule 510).
+
+**303.4** Building a Locale means placing it face down into the Asset Row. While face down and unrevealed it functions as an Asset, not a Locale.
+
+**303.5** Locales are **Unique** (Section 705), including generic capital-ship Locales unless a card or rule establishes an exception.
+
+## 304. Shifts
+
+**304.1** Shift cards have Amber frames and the Shift type. They represent events, tactics, Force abilities, and other circumstances affecting gameplay.
+
+**304.2** A player may play a Shift from the Hand or Asset Row when they have Priority and satisfy its costs, restrictions, and other requirements.
+
+**304.3** Playing a Shift follows the procedures for playing effects (Section 505) and these additional rules.
+
+**304.4** To play a Shift from the Asset Row, reveal the card and turn it face up during announcement, before placing its effect on the Matrix. The face-up object has both the Shift and Asset types.
+
+**304.5** A Shift played from the **Hand** is itself placed on the Matrix. A Shift played from the **Asset Row** remains in the Asset Row and places only its effect on the Matrix.
+
+**304.6** A Shift played from the Hand goes to its owner's Recovery Bay when its effect resolves, is negated, or otherwise leaves the Matrix. A Shift played from the Asset Row remains face up in that row.
+
+### Persistent Shifts
+
+**304.7** Some Shifts have the **Persistent** keyword (formerly Ongoing) and the corresponding icon.
+
+**304.8** Text before the Persistent keyword is treated as the Shift's initial effect on the Matrix. A Persistent Shift without preceding text still generates an effect on the Matrix; that effect resolves normally but creates no modifier.
+
+**304.9** Text after Persistent is the Shift's **Persistent power**, not part of its initial Matrix effect. Persistent text has no operative modifier when the Shift was played from Hand. When played from the Asset Row, its Persistent power becomes active immediately after the Shift has been successfully played, **before** the next player receives Priority, and functions while it remains face up in the Asset Row with active text.
+
+**304.10** Shifts are **not Unique** by default. Multiple face-up Shifts with the same name may coexist unless another rule or effect specifies otherwise.
+
+### Starships and card types — approved classification
+
+- Personal ships (such as an X-wing or freighter) **can be Gear** attached to Characters.
+- Capital ships (such as a Star Destroyer or fleet flagship) **can be Locales** in the Asset Row.
+- These are classification decisions, **not** a separate vehicle combat system and do not alter attachment or Locale uniqueness rules.
+- Specific card designs and any exceptional Gear capacity or capital-ship effects remain to be designed.
+
+---
+
+# 4. Turn Sequence
+
+**Chapter status: APPROVED.**  
+The approved term **Revival Phase** replaces *Recovery Phase*; **revive** replaces the verb *recover*. The **Recovery Bay** zone retains its name.
+
+## 400. General
+
+**400.1** Each turn contains four phases in this order:
+
+1. **Draw Phase**
+2. **Build Phase**
+3. **Combat Phase**
+4. **Revival Phase**
+
+**400.2** All players participate in the **same turn** and share these phases.
+
+**400.3** Phases may contain steps, and steps may contain substeps, carried out in the specified order.
+
+**400.4** During phases containing player-specific steps, each player performs their own steps, not a shared step.
+
+**400.5** Starting with the **Primary Player**, each player completes all their own steps in the phase in order before the next player clockwise begins theirs. During a player's step and substeps, that player is the Primary Player. Outside any step or substep, the initiative holder is the Primary Player.
+
+**400.6** Perform any prescribed beginning- and ending-of-phase or step actions at their specified times.
+
+**400.7** When all players pass Priority consecutively on an empty Matrix, advance to the appropriate phase, step, or substep, subject to exceptions.
+
+**400.7a** Advancing to a phase ends the current phase and its remaining steps/substeps before beginning the next phase.
+
+**400.7b** Advancing to a step ends the current step and its remaining substeps before beginning the next step in that phase.
+
+**400.7c** Advancing to a substep ends the current substep and begins the next substep.
+
+**400.7d** In the Revival Phase, complete the required **wrap-up** before the phase ends (Rule 408.2).
+
+**400.7e** In an Attack Substep, complete the required **attack-conclusion actions** before the substep ends (Rule 602.4).
+
+**400.8** At the beginning of a phase, step, or substep, powers triggered "at the start of" it trigger and are added to the Matrix, following applicable timing rules (Rule 506.3). Then the Primary Player receives Priority. Special beginning-of-phase rules also apply.
+
+## 401. Draw Phase
+
+**401.1** At the beginning of the Draw Phase, the game adds this game-based effect to the Matrix:
+
+> Each player draws two cards.
+
+Then start-of-Draw-Phase triggers and applicable triggers waiting from the preceding turn's Revival Phase wrap-up are added to the Matrix in the appropriate order (Section 506). The Primary Player receives Priority. The game-based draw effect resolves normally; players draw **two** cards when it resolves.
+
+Drawing occurs on the first turn as on later turns. Inability to draw from an empty Deck does not by itself cause loss (Rule 102.6).
+
+## 402. Build Phase
+
+**402.1** The Build Phase contains **Asset Step**, **Recruit Step**, and **Formation Step**, in that order. Beginning with the initiative holder, each player performs all three of their own steps before the next player clockwise begins theirs.
+
+**402.2** At the beginning of the Build Phase, start-of-phase powers trigger and are added to the Matrix. The Primary Player receives Priority. Consecutive passes on an empty Matrix advance the game to the first player's Asset Step.
+
+## 403. Asset Step
+
+**403.1** At the beginning of their Asset Step, a player may **build one Asset** by placing a card from Hand face down into their Asset Row. After the decision and any build, start-of-Asset-Step powers trigger and are added to the Matrix. The Primary Player receives Priority.
+
+**403.2** Place a newly built Asset immediately to the **right** of the rightmost existing Asset. Assets remain in a single ordered row.
+
+**403.3** Assets cannot be freely rearranged; only a rule or effect permitting or requiring movement may change their positions (Rules 512.5 and 706.3).
+
+**403.4** Building is optional, but the player must **explicitly choose** to build or decline before the beginning-of-step procedure completes.
+
+**403.5** Every object in the Asset Row has the Asset characteristic, face up or face down. Face-up Assets may have additional characteristics or types (Rule 701.11).
+
+## 404. Recruit Step
+
+**404.1** At the beginning of a player's Recruit Step, add **one Asset Point per Asset they control** to their Asset Pool. Then start-of-step triggers are added to the Matrix, and the Primary Player receives Priority.
+
+**404.2** During their own Recruit Step, a player may spend Asset Points to recruit Characters and Gear or play eligible effects requiring Asset Points. A player cannot normally play an effect requiring or generating Asset Points outside their own Recruit Step.
+
+**404.2a** Other legal actions, including eligible Shifts and powers, remain available during a Recruit Step; they are not limited to actions that spend Asset Points.
+
+**404.3** Recruiting requires that it be the player's own Recruit Step, that player be the Primary Player with Priority, the **Matrix be empty**, and all recruitment costs and requirements be satisfied.
+
+**404.4** Character recruitment follows Rule 301.3; Gear recruitment follows Rule 302.3; the general procedures for playing effects are in Section 505.
+
+**404.5** At the end of a player's Recruit Step, **unspent Asset Points disappear**, without penalty, and never carry over to another Recruit Step or turn.
+
+## 405. Formation Step
+
+**405.1** At the beginning of their Formation Step, a player may rearrange Characters they control **within their current area**, including movement between Front and Support Rows. Then start-of-step triggers enter the Matrix, and the Primary Player receives Priority.
+
+**405.2** Repositioning does not by itself change characteristics except those dependent on position, such as being in the Front Row or being protected. A Character remains the same object.
+
+**405.3** Every Character occupies its own position; no two Characters may occupy one position. The dividing column between Battlefield and Shadows may not be occupied.
+
+**405.4** Any legal formation is permitted. Neither row has a maximum Character count; gaps and empty columns are allowed.
+
+**405.5** Normal formation cannot move Characters between **Battlefield and Shadows**, or into other players' rows, including teammates' rows. Such movement requires specific permission (Rule 512.3).
+
+## 406. Combat Phase
+
+**406.1** Each player has one **Attack Step** during the Combat Phase. Each Attack Step can contain zero or more optional **Attack Substeps**. Follow Section 400 for order, Section 407 for Attack Steps, and Sections 601–602 for attacks.
+
+**406.2** At the beginning of the Combat Phase, start-of-phase powers trigger and enter the Matrix. The Primary Player receives Priority. Consecutive passes on an empty Matrix advance to the first player's Attack Step.
+
+## 407. Attack Step
+
+**407.1** At the beginning of an Attack Step, its start-of-step powers trigger and enter the Matrix. The Primary Player receives Priority.
+
+**407.2** During their Attack Step, a player may propose any number of attacks, provided each is proposed and concluded separately (Section 601). A new attack cannot be proposed until the prior attack concludes.
+
+**407.3** Every player participates in the Attack Substep for a proposed attack (Section 602).
+
+**407.4** After an attack concludes, its Attack Substep ends. Attack-conclusion triggers are added to the Matrix. The Primary Player receives Priority and their Attack Step continues.
+
+**407.5** A player may propose an attack only while they have Priority, while the Matrix is empty, during their **own Attack Step**, and after every previous proposed attack has concluded. Proposed attackers and defenders must also satisfy Section 601's legality requirements.
+
+## 408. Revival Phase
+
+**408.1** At the beginning of the Revival Phase, all powers and modifiers that trigger at its start trigger and enter the Matrix. Then the Primary Player receives Priority.
+
+### 408.2 Revival Phase Wrap-Up
+
+**408.2** When every player passes Priority consecutively on an empty Matrix during the Revival Phase, mandatory **wrap-up** actions begin in the order below. No player receives Priority during wrap-up or between these actions. Effects triggered during wrap-up wait to be added to the Matrix at the start of the next turn's Draw Phase.
+
+**408.2a — Endurance Check.** Every player at **0 or less Endurance** loses. If this would make every remaining player lose, the player or players with the **highest Endurance** do not lose. Apply Rule 102.3 to players who lose.
+
+**408.2b — Revive Characters.** Each player may select **one Stunned Character** they control to revive. The Primary Player chooses first and remaining players choose clockwise. Choosing is optional. After all choices, selected Characters **revive simultaneously**. Then each player **Defeats** all their remaining Stunned Characters. A Stunned Character that cannot be Defeated remains Stunned.
+
+**408.2c — Ready Objects.** Each player readies all objects they control.
+
+**408.2d — End Turn-Long Modifiers.** All modifiers with duration "this turn" cease to apply.
+
+**408.2e — Pass Initiative.** Initiative passes clockwise to the next player. The Revival Phase ends, completing the turn.
+
+**Critical distinction:** **Reviving** a Character removes its Stunned characteristic; it does **not** return a card from the **Recovery Bay** to play.
+
+---
+
+# 5. Powers, Effects, and Modifiers
+
+**Chapter status: IN PROGRESS.** Sections **500** and **501** approved. Section **502** is included below as an unapproved draft and remains the next decision point.
+
+## 500. Powers
+
+**500.1** Powers exist on cards and objects. Additional costs or restrictions governing the playing of a card are Continuous Powers functioning in the zone from which the card is played.
+
+**500.2** Unless otherwise specified, a card's powers function only while it is an object in the In-Play Zone. Powers may function in other zones only where the card's text or an applicable rule expressly allows it.
+
+**500.3** There are three types of powers:
+
+1. **Action Powers** (formerly Payment Powers)
+2. **Triggered Powers**
+3. **Continuous Powers**
+
+**500.3a** An **Exert Power** is an Action Power whose cost includes the **Exert** keyword. Every Exert Power is an Action Power, but not all Action Powers are Exert Powers.
+
+**500.4** Separate paragraphs in card text normally indicate separate powers. Reference rules may use the notation **<p>** to indicate a paragraph break. Some keyword powers may be grouped on one line for space.
+
+## 501. Action Powers
+
+**501.1** Action Powers are identified by the arrow **>>>** separating the power's cost from its effect. Text before it is the cost; text after it is the effect. Playing an Action Power creates an **Action Effect** on the Matrix (Section 505).
+
+**501.2** Unless specifically stated otherwise, only an object's controller may play its Action Powers.
+
+**501.3** Unless specifically stated otherwise, a player may play an Action Power whenever they have Priority and can pay its entire cost (Section 203.6). A power may be used repeatedly if its cost is payable each time and no usage restriction applies. Following successful play and the addition of applicable triggered effects, the player receives Priority again (Rule 505.1f).
+
+### 501.4 Restrictions on Power Usage
+
+**501.4** Restrictions on how often an Action Power can be played apply to that **specific power** of that **specific object or card**, not all cards with the same name. They continue during the restricted interval while the object and power remain the same. A card leaving play and returning is a new object, so the former object's usage restriction does not carry over.
+
+**501.4a** Changing controllers or moving between areas inside the same In-Play Zone does not create a new object or reset usage restrictions.
+
+**501.4b** Becoming **Stunned**, then **reviving**, does not create a new Character. Attached Gear whose game text temporarily becomes inactive and active again remains the same object. Neither resets power-use restrictions.
+
+**501.4c** A Shift or Locale turned face down remains the same object but no longer remembers choices or events from when it was face up, as governed by Rule 701.11c–d.
+
+**501.4d** If a power ceases to exist and later returns, it is considered the same power **if and only if** its source remains the same object.
+
+### 501.5 Powers Functioning Outside the In-Play Zone
+
+**501.5** Some Action Powers expressly function in another zone. They may be played from the specified zone when all costs and restrictions are met. For example, a card could have an Action Power played from its controller's Hand by discarding that card as a cost.
+
+### Exert vs. Exhaust
+
+An **Exert** cost requires its source object to be **Ready** and exhausts that source when paid. **Exhausted** is the resulting object state. Exhausting an object for a different effect is not automatically paying an Exert cost. An Action Power's cost is paid when played; negating its effect does not refund that cost.
+
+## 502. Triggered Powers — DRAFT, NOT YET APPROVED
+
+> **Review checkpoint:** The wording below is the latest proposed adaptation. It is **not finalized**. Review this section against the November 13, 2005 source before approval, particularly the before/after-event exceptions.
+
+**502.1** Triggered Powers are identified by the phrases **"at the start of," "when,"** or **"whenever."** They trigger when their specified events occur with their applicable conditions satisfied, generating Triggered Effects on the Matrix.
+
+**502.2** A Triggered Power triggers separately for every qualifying instance of the event, including simultaneous qualifying events.
+
+**502.3** Except as provided in Rule 502.4, check the game state immediately **after** an event to determine whether the relevant Triggered Power exists and triggers.
+
+**502.4** For powers triggered by an object **becoming Stunned** or **leaving play**, use its state immediately **before** the event. The original special treatment of powers of Characters or Gear leaving play while their text was inactive is retained.
+
+**502.5 — Conditional Triggers.** An "if" clause immediately following the triggering event may establish a Conditional Trigger. Its condition must be true when the event occurs and again when the resulting Triggered Effect resolves. If no longer true, that effect is negated by the game rules.
+
+**502.6 — State-Triggered Powers.** This formerly supported category is not used; abilities should employ the supported trigger types.
+
+**502.7** An object "becomes" a state or characteristic only when it previously did **not** have that state or characteristic. It cannot "become" what it already is until first ceasing to possess it.
+
+**502.7a** **Stun Endurance Loss** is not itself a Triggered Power, but uses the same "becomes" definition.
+
+**502.7b** A power triggering when a Character becomes powered-up triggers each time a **Power-Up modifier** is applied (Rule 707.4).
+
+### Example notes (illustrative, not finalized cards)
+
+- **"When this Character becomes Stunned, draw a card."** can trigger even though the Character's text becomes inactive upon being Stunned, because the game looks immediately before the event.
+- **"Whenever an opposing Character becomes Stunned, draw a card."** triggers twice when two qualifying opposing Characters become Stunned simultaneously.
+- A Character already Stunned does not newly "become Stunned" without first ceasing to be Stunned.
+
+## Remaining Chapter 5 sections — not yet reviewed
+
+The original November 13, 2005 rules list these remaining sections. Their titles and content must be adapted and individually approved; the list is **not a set of approved Star Wars rules**:
+
+| Section | Source subject | Status |
+|---|---|---|
+| 503 | Continuous Powers | Not reviewed |
+| 504 | Effects | Not reviewed |
+| 505 | Playing Effects | Not reviewed |
+| 506 | Triggered Effects | Not reviewed |
+| 507 | Game-Based Effects | Not reviewed |
+| 508 | Resolving Effects | Not reviewed |
+| 509 | Negating Effects | Not reviewed |
+| 510 | Flipping Locations (to be adapted as Locales) | Not reviewed |
+| 511 | Types of Modifiers | Not reviewed |
+| 512 | One-Shot Modifiers | Not reviewed |
+| 513 | Continuous Modifiers | Not reviewed |
+| 514 | Interaction of Modifiers | Not reviewed |
+| 515 | Timestamps of Modifiers | Not reviewed |
+
+Chapters 6 (Attacking) and 7 (Additional Rules) also remain to be reviewed in detail. Keep original section numbers intact.
+
+---
+
+# Terminology and design decisions
+
+## Approved term mapping
+
+| Original Vs. System term | Star Wars VS. System term |
+|---|---|
+| Equipment | **Gear** |
+| Location | **Locale** |
+| Plot Twist | **Shift** |
+| Army | **Unit** |
+| Willpower | **Resolve** |
+| Flight | **Airborne** |
+| Range | **Reach** |
+| Ongoing | **Persistent** |
+| KO / KO'd | **Defeat / Defeated** |
+| KO'd Pile | **Recovery Bay** |
+| Removed from Game | **Exile / Exiled Zone** |
+| Visible Area | **Battlefield** |
+| Hidden Area | **Shadows** |
+| Resource / Resource Row | **Asset / Asset Row** |
+| Resource Points / Resource Pool | **Asset Points / Asset Pool** |
+| Resource Step | **Asset Step** |
+| Chain | **Matrix** |
+| Counter | **Charge** |
+| Recovery Phase | **Revival Phase** |
+| Recover / Recovered / Recovering | **Revive / Revived / Reviving** |
+| Payment Power | **Action Power** |
+| Payment Effect | **Action Effect** |
+| Activated Power | **Exert Power** |
+| Activate (cost keyword) | **Exert** |
+
+**Terms unchanged:** Character, Hand, Deck, In-Play, Front Row, Support Row, Recruit Step, Formation Step, Priority, ATK, DEF, Stunned, Exhaust, Ready, Threshold Cost, Recruit Cost, Endurance, Unique, Conditional Trigger, and other rules terms unless specifically updated.
+
+**Important distinction:** The **Revival Phase** and the **Recovery Bay** are different. Reviving a Stunned Character does not remove it from the Recovery Bay.
+
+## Explicitly approved rule departures
+
+1. **Selective mulligan (101.6):** Replace zero to four cards once, bottom-deck selected cards in chosen order, draw equal number, no shuffle.
+2. **Card set layout:** Four distinct type colors; a separate rarity symbol instead of rarity-coded expansion text.
+3. **Unit:** The Army keyword/version renamed Unit, retaining unlimited deck copies and non-Unique behavior.
+4. **Ships:** Personal starships are eligible Gear designs; capital ships are eligible Locale designs, without adding a new card type.
+5. **Power vocabulary:** Action Power / Action Effect and Exert Power / Exert are renamed without changing gameplay.
+
+## Retained default mechanics worth protecting
+
+- 60-card minimum, no deck size maximum; four copies per version except Unit.
+- Four-card opening Hand; 50 starting Endurance.
+- One Gear per Character by default; extra capacity only through explicit exceptions.
+- Locales Unique; Shifts not Unique.
+- Characters with the same *name* normally cannot coexist despite different versions, but a Character's alter ego/identity does not automatically make differently named cards duplicates.
+- Shared turns and four phases.
+- Two cards drawn by a game-based effect on the Matrix each Draw Phase.
+- One optional Asset built at the beginning of the Asset Step.
+- One Asset Point per Asset at the beginning of the Recruit Step; unused points expire at its end.
+- Multiple attacks in one Attack Step, resolved one by one.
+- One optional Stunned Character revived per player in the Revival Phase wrap-up, then remaining Stunned Characters Defeated.
+- Endurance-based elimination checked in wrap-up, not immediately upon crossing zero.
+- Matrix effects follow last-in, first-out order.
+- Priority and the game's triggered-effect timing preserved.
+
+## Deferred design choices
+
+- Card frame artwork, icon design, and rarity symbol artwork.
+- The name and detailed implementation of the original **Cosmic** Charge keyword (original Rule 707.8).
+- Specific Star Wars teams, versions, Character statistics, Gear cards, and capital-ship Locale card designs.
+- Exact rulings involving Concealed, Concealed—Optional, and other keywords when Chapter 7 is reviewed.
+- All unapproved Chapters 5–7 sections, beginning with Rule 502.
+
+---
+
+# Review log
+
+| Scope | Decision | Status |
+|---|---|---|
+| 100–104 | Preserve fundamentals; adopt selective mulligan | Approved |
+| 200–214 | New card terminology, zones, Assets, Charges, Matrix | Approved |
+| 300–304 | Character, Gear, Locale, Shift; personal ships as Gear and capital ships as Locales | Approved |
+| 400–408 | Preserve turn sequence; rename Recovery Phase to Revival Phase and recover to revive | Approved |
+| 500 | Three kinds of powers; Action Power/Exert Power terminology | Approved |
+| 501 | Action Powers and Exert cost keyword, original mechanics retained | Approved |
+| 502 | Triggered Powers draft prepared; awaiting decision | **Pending** |
+
+**Next review:** Section **502 — Triggered Powers**. After approval, update that section's status here and proceed to **503 — Continuous Powers**. Continue updating this same Markdown file.
+
