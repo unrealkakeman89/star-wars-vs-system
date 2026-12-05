@@ -19,7 +19,7 @@ const root="https://raw.githubusercontent.com/unrealkakeman89/vs_system_database
 const fields={type:"Type",set:"Card Set",rarity:"Rarity",universe:"Universe",flight:"Flight",range:"Range",concealed:"Concealed",ongoing:"Ongoing",banned:"Banned",trait:"Mutant Trait"};
 let cards=[],images={},filtered=[],page=0,view="gallery",ready=false;
 const node=(tag,value,cls)=>{const el=document.createElement(tag);if(value!==undefined)el.textContent=value;if(cls)el.className=cls;return el};
-const teams=c=>str(c.Team).split(/\s+\/\s+/).filter(Boolean);
+const teams=c=>[...new Set(str(c.Team).split(/\s*\/\s*/).map(str).filter(Boolean))];
 const values=(list)=>[...new Set(list.filter(Boolean))].sort((a,b)=>a.localeCompare(b));
 function fill(id,items){const sel=$(id);sel.replaceChildren(new Option("All",""));for(const item of items)sel.add(new Option(item,item));}
 function title(c){return [c.Name,c.Version].filter(Boolean).join(" — ")}
