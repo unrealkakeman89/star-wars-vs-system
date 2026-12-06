@@ -3,7 +3,7 @@
 > **Living rules document**  
 > Source foundation: *Vs. System TCG Comprehensive Rules*, version 1.7 (November 13, 2005).  
 > Consolidated: December 5, 2026.  
-> **Approval state:** Chapters 1–4 and Sections 500–504 approved. Section 505 is drafted but **not yet approved**. Sections 506 onward remain to be reviewed.  
+> **Approval state:** Chapters 1–4 and Sections 500–505 approved. Section 506 is drafted but **not yet approved**. Sections 507 onward remain to be reviewed.  
 > This document is an adapted working rules manuscript, not an official Upper Deck publication. Where earlier approved wording was not available verbatim, the corresponding sections have been consolidated from the source mechanics and recorded decisions. The approved decisions control over incidental editorial phrasing.
 
 ## How this document is maintained
@@ -21,7 +21,7 @@
 2. [Parts of the Game](#2-parts-of-the-game) — approved
 3. [Card Types](#3-card-types) — approved
 4. [Turn Sequence](#4-turn-sequence) — approved
-5. [Powers, Effects, and Modifiers](#5-powers-effects-and-modifiers) — Sections 500–504 approved; 505 draft
+5. [Powers, Effects, and Modifiers](#5-powers-effects-and-modifiers) — Sections 500–505 approved; 506 draft
 6. [Terminology and design decisions](#terminology-and-design-decisions)
 7. [Review log](#review-log)
 
@@ -571,7 +571,7 @@ Drawing occurs on the first turn as on later turns. Inability to draw from an em
 
 # 5. Powers, Effects, and Modifiers
 
-**Chapter status: IN PROGRESS.** Sections **500–504** approved. Section **505** is included below as an unapproved draft and remains the next decision point.
+**Chapter status: IN PROGRESS.** Sections **500–505** approved. Section **506** is included below as an unapproved draft and remains the next decision point.
 
 ## 500. Powers
 
@@ -689,9 +689,9 @@ For example, text might specify "target Character," "target Locale you control,"
 - **Gear recruitment:** An effect recruiting Gear must select a Character that can legally receive the Gear. A Stunned Character or a Character in the Shadows is normally ineligible under Rule 302.3a.
 - **Control of a triggered effect:** If an object's controller changes after its power triggers, the effect is still controlled by the player who controlled the source **when it triggered**.
 
-## 505. Playing Effects — DRAFT, NOT YET APPROVED
+## 505. Playing Effects
 
-> **Review checkpoint:** Adapted from the November 13, 2005 Comprehensive Rules, Section 505, PDF pages 32–33. Retains Rule 505.1 and 505.1a–f, plus 505.2–505.4, with approved **Matrix**, **Shift**, **Asset Row**, **Character**, **Gear**, and **Action Power** terminology. Awaiting user approval.
+**Approval status: APPROVED.** The six-step effect-playing procedure, rewind rule, duration-based timing restrictions, and effect independence preserve their original mechanics, using the approved Star Wars terminology.
 
 ### 505.1 Procedure for Playing an Effect
 
@@ -757,14 +757,41 @@ Removing that source does **not** negate the effect. Modifying the source does *
 - The behavior of pending **triggered effects** is specified in Section 506.
 - This section makes **no changes** to the already approved replacement of *Payment Power* with **Action Power**, *Activated Power* with **Exert Power**, or *Activate* with **Exert**.
 
+## 506. Triggered Effects — DRAFT, NOT YET APPROVED
+
+> **Review checkpoint:** Adapted from Section 506 of the November 13, 2005 *Vs. System TCG Comprehensive Rules*, version 1.7, PDF page 34. Includes Rules 506.1, 506.2, 506.2a, 506.3, and 506.4 without mechanical changes. Awaiting approval.
+
+**506.1** Triggered Effects may trigger at any time, including while another effect is resolving or while no player has **Priority**.
+
+**506.2** Whenever a player is about to receive **Priority**, any Triggered Effects that have already triggered but have not yet been added to the **Matrix** are added to the Matrix **before** that player receives Priority.
+
+**506.2a** If several Triggered Effects are waiting to be added to the Matrix, the **Primary Player** chooses the order in which their Triggered Effects are added, and those effects are added in the chosen order.
+
+Next, the player immediately clockwise from the Primary Player chooses the order in which their own waiting Triggered Effects are added, and those effects are added **on top of** the preceding player's effects.
+
+Continue clockwise, repeating this procedure for each player with waiting Triggered Effects.
+
+**506.3** Adding a Triggered Effect to the Matrix follows the applicable procedures for playing effects (Section 505). However, Triggered Effects are **not themselves "played"** and have **no costs to pay during their announcement**.
+
+**506.4** If a Triggered Effect requires one or more targets but legal targets cannot be chosen, or any other choices required during its announcement cannot legally be made, remove that Triggered Effect from the Matrix **before its announcement is completed**. The game then continues without that effect on the Matrix.
+
+### Examples (illustrative, not finalized cards)
+
+**Waiting for Priority.** A Character's hypothetical "Whenever another Jedi Character you control becomes Stunned, draw a card" power triggers while an effect on the Matrix is resolving. The resulting Triggered Effect waits until the next time a player is about to receive Priority. It is then added to the Matrix **before** that player receives Priority.
+
+**Multiple players' triggers.** In a two-player game, both players have waiting Triggered Effects. The Primary Player places their effects on the Matrix in the order they choose. The other player then places their own effects **above** those effects. Because the Matrix resolves **last in, first out**, the other player's most recently added effect normally resolves first if no additional actions intervene.
+
+**No legal target.** A power triggers with "When this Character leaves play, Stun target ready Character." If there is no legal ready Character when the Triggered Effect is announced, that effect is removed from the Matrix before announcement finishes. The triggering event still occurred; the effect simply cannot be put on the Matrix legally.
+
+**No playing cost.** A Triggered Effect is not played by a player and cannot require a payment during announcement merely because it followed portions of the Section 505 announcement procedure.
+
 ## Remaining Chapter 5 sections — not yet approved
 
-The original November 13, 2005 rules list these remaining sections. Section 505 has been drafted above but is **not approved**. The others still require detailed review; none of these entries constitutes an approved rule:
+The original November 13, 2005 rules list these remaining sections. Section 506 has been drafted above but is **not approved**. The others still require detailed review; none of these entries constitutes an approved rule:
 
 | Section | Source subject | Status |
 |---|---|---|
-| 505 | Playing Effects | Draft — awaiting approval |
-| 506 | Triggered Effects | Not reviewed |
+| 506 | Triggered Effects | Draft — awaiting approval |
 | 507 | Game-Based Effects | Not reviewed |
 | 508 | Resolving Effects | Not reviewed |
 | 509 | Negating Effects | Not reviewed |
@@ -845,7 +872,7 @@ Chapters 6 (Attacking) and 7 (Additional Rules) also remain to be reviewed in de
 - The name and detailed implementation of the original **Cosmic** Charge keyword (original Rule 707.8).
 - Specific Star Wars teams, versions, Character statistics, Gear cards, and capital-ship Locale card designs.
 - Exact rulings involving Concealed, Concealed—Optional, and other keywords when Chapter 7 is reviewed.
-- All unapproved Chapters 5–7 sections, beginning with Rule 505.
+- All unapproved Chapters 5–7 sections, beginning with Rule 506.
 
 ---
 
@@ -862,7 +889,8 @@ Chapters 6 (Attacking) and 7 (Additional Rules) also remain to be reviewed in de
 | 502 | Triggered Powers approved; preserve all original mechanics | Approved |
 | 503 | Continuous Powers approved; preserve both original rules | Approved |
 | 504 | Effects approved; preserve all original mechanics | Approved |
-| 505 | Playing Effects drafted; awaiting approval | **Pending** |
+| 505 | Playing Effects approved; preserve all original mechanics | Approved |
+| 506 | Triggered Effects drafted; awaiting approval | **Pending** |
 
-**Next review:** Section **505 — Playing Effects**. After approval, update that section's status here and proceed to **506 — Triggered Effects**. Continue updating this same Markdown file.
+**Next review:** Section **506 — Triggered Effects**. After approval, update that section's status here and proceed to **507 — Game-Based Effects**. Continue updating this same Markdown file.
 
