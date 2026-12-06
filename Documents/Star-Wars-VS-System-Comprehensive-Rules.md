@@ -3,7 +3,7 @@
 > **Living rules document**  
 > Source foundation: *Vs. System TCG Comprehensive Rules*, version 1.7 (November 13, 2005).  
 > Consolidated: December 5, 2026.  
-> **Approval state:** Chapters 1–4 and Sections 500–505 approved. Section 506 is drafted but **not yet approved**. Sections 507 onward remain to be reviewed.  
+> **Approval state:** Chapters 1–4 and Sections 500–506 approved. Section 507 is drafted but **not yet approved**. Sections 508 onward remain to be reviewed.  
 > This document is an adapted working rules manuscript, not an official Upper Deck publication. Where earlier approved wording was not available verbatim, the corresponding sections have been consolidated from the source mechanics and recorded decisions. The approved decisions control over incidental editorial phrasing.
 
 ## How this document is maintained
@@ -21,7 +21,7 @@
 2. [Parts of the Game](#2-parts-of-the-game) — approved
 3. [Card Types](#3-card-types) — approved
 4. [Turn Sequence](#4-turn-sequence) — approved
-5. [Powers, Effects, and Modifiers](#5-powers-effects-and-modifiers) — Sections 500–505 approved; 506 draft
+5. [Powers, Effects, and Modifiers](#5-powers-effects-and-modifiers) — Sections 500–506 approved; 507 draft
 6. [Terminology and design decisions](#terminology-and-design-decisions)
 7. [Review log](#review-log)
 
@@ -571,7 +571,7 @@ Drawing occurs on the first turn as on later turns. Inability to draw from an em
 
 # 5. Powers, Effects, and Modifiers
 
-**Chapter status: IN PROGRESS.** Sections **500–505** approved. Section **506** is included below as an unapproved draft and remains the next decision point.
+**Chapter status: IN PROGRESS.** Sections **500–506** approved. Section **507** is included below as an unapproved draft and remains the next decision point.
 
 ## 500. Powers
 
@@ -757,9 +757,9 @@ Removing that source does **not** negate the effect. Modifying the source does *
 - The behavior of pending **triggered effects** is specified in Section 506.
 - This section makes **no changes** to the already approved replacement of *Payment Power* with **Action Power**, *Activated Power* with **Exert Power**, or *Activate* with **Exert**.
 
-## 506. Triggered Effects — DRAFT, NOT YET APPROVED
+## 506. Triggered Effects
 
-> **Review checkpoint:** Adapted from Section 506 of the November 13, 2005 *Vs. System TCG Comprehensive Rules*, version 1.7, PDF page 34. Includes Rules 506.1, 506.2, 506.2a, 506.3, and 506.4 without mechanical changes. Awaiting approval.
+**Approval status: APPROVED.** Retains the original triggered-effect timing, clockwise ordering, announcement, and invalid-target rules without mechanical changes.
 
 **506.1** Triggered Effects may trigger at any time, including while another effect is resolving or while no player has **Priority**.
 
@@ -785,14 +785,51 @@ Continue clockwise, repeating this procedure for each player with waiting Trigge
 
 **No playing cost.** A Triggered Effect is not played by a player and cannot require a payment during announcement merely because it followed portions of the Section 505 announcement procedure.
 
+## 507. Game-Based Effects — DRAFT, NOT YET APPROVED
+
+> **Review checkpoint:** Adapted from Section 507 of the *Vs. System TCG Comprehensive Rules*, version 1.7 (November 13, 2005), printed pp. 34–35 / PDF pages 34–35. Preserves 507.1 and 507.1a–c and adapts the approved **Matrix**, **Action Power**, **Character**, **Revival Phase**, and related terminology. Awaiting approval.
+
+**507.1** **Game-Based Effects** are effects permitted or required by the rules of the game that are placed on the **Matrix**.
+
+Game-Based Effects are not created by **Action Powers** or **Triggered Powers**, but otherwise follow the applicable procedures for playing effects (see Section 505).
+
+The following Game-Based Effects are defined by these Comprehensive Rules.
+
+**507.1a — Draw Phase.** At the beginning of the **Draw Phase**, the game places the following Game-Based Effect on the Matrix:
+
+> Each player draws two cards.
+
+Next, powers and modifiers that trigger at the start of the Draw Phase trigger and are added to the Matrix. The **Primary Player** then receives **Priority** (see Rule 401.1).
+
+**507.1b — Power-Up.** A player may play the following Game-Based Effect:
+
+> Target attacker or defender you control becomes powered-up.
+
+The cost of playing this effect is **discarding a Character card that shares a name with the chosen target Character**.
+
+Because a Power-Up modifier has a duration of **"this attack,"** this Game-Based Effect may be played **only during an Attack Substep** (see Rule 707.4a).
+
+**507.1c — Reinforcement.** A player may play the following Reinforcement Game-Based Effect:
+
+> Target defender you control has Reinforcement this attack.
+
+The cost of playing this effect is **exhausting a Support Row Character that shares a team affiliation with, and is adjacent to, the targeted defender** (see Rule 701.10a).
+
+Because the effect grants Reinforcement **"this attack,"** the duration-based restriction in Rule 505.3 limits it to an **Attack Substep**. The defender must be a legal target.
+
+### Examples — illustrative only
+
+- **Draw Phase:** At the beginning of each turn's Draw Phase, the Game-Based Effect is placed on the Matrix. Start-of-Draw-Phase triggers are added afterward; if they are on top when everyone passes, they resolve before the two-card draw.
+- **Power-Up:** During an Attack Substep, a player controlling an attacking or defending Character named *Luke Skywalker* can discard a Character card **also named Luke Skywalker** as the cost to play the Power-Up Game-Based Effect. The Character becomes powered-up on resolution. Under the original Rule 707.4, this gives **+1 ATK and +1 DEF this attack**, and multiple Power-Ups accumulate. These Power-Up details remain subject to the formal review of Rule 707.4.
+- **Reinforcement:** During an Attack Substep, an eligible **Ready** Character in the Support Row that is **adjacent** to the defender and shares **at least one team affiliation** with it may be exhausted as the cost of playing the Reinforcement effect. On resolution, the defender has Reinforcement this attack. The underlying effect of Reinforcement on Breakthrough is described in Rule 701.10b and will be reviewed in Chapter 7.
+
 ## Remaining Chapter 5 sections — not yet approved
 
-The original November 13, 2005 rules list these remaining sections. Section 506 has been drafted above but is **not approved**. The others still require detailed review; none of these entries constitutes an approved rule:
+The original November 13, 2005 rules list these remaining sections. Section 507 has been drafted above but is **not approved**. The others still require detailed review; none of these entries constitutes an approved rule:
 
 | Section | Source subject | Status |
 |---|---|---|
-| 506 | Triggered Effects | Draft — awaiting approval |
-| 507 | Game-Based Effects | Not reviewed |
+| 507 | Game-Based Effects | Draft — awaiting approval |
 | 508 | Resolving Effects | Not reviewed |
 | 509 | Negating Effects | Not reviewed |
 | 510 | Flipping Locations (to be adapted as Locales) | Not reviewed |
@@ -872,7 +909,7 @@ Chapters 6 (Attacking) and 7 (Additional Rules) also remain to be reviewed in de
 - The name and detailed implementation of the original **Cosmic** Charge keyword (original Rule 707.8).
 - Specific Star Wars teams, versions, Character statistics, Gear cards, and capital-ship Locale card designs.
 - Exact rulings involving Concealed, Concealed—Optional, and other keywords when Chapter 7 is reviewed.
-- All unapproved Chapters 5–7 sections, beginning with Rule 506.
+- All unapproved Chapters 5–7 sections, beginning with Rule 507.
 
 ---
 
@@ -890,7 +927,8 @@ Chapters 6 (Attacking) and 7 (Additional Rules) also remain to be reviewed in de
 | 503 | Continuous Powers approved; preserve both original rules | Approved |
 | 504 | Effects approved; preserve all original mechanics | Approved |
 | 505 | Playing Effects approved; preserve all original mechanics | Approved |
-| 506 | Triggered Effects drafted; awaiting approval | **Pending** |
+| 506 | Triggered Effects approved; preserve all original mechanics | Approved |
+| 507 | Game-Based Effects drafted; awaiting approval | **Pending** |
 
-**Next review:** Section **506 — Triggered Effects**. After approval, update that section's status here and proceed to **507 — Game-Based Effects**. Continue updating this same Markdown file.
+**Next review:** Section **507 — Game-Based Effects**. After approval, update that section's status here and proceed to **508 — Resolving Effects**. Continue updating this same Markdown file.
 
