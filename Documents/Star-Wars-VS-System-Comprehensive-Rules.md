@@ -3,7 +3,7 @@
 > **Living rules document**  
 > Source foundation: *Vs. System TCG Comprehensive Rules*, version 1.7 (November 13, 2005).  
 > Consolidated: December 5, 2026.  
-> **Approval state:** Chapters 1–4 and Sections 500–506 approved. Section 507 is drafted but **not yet approved**. Sections 508 onward remain to be reviewed.  
+> **Approval state:** Chapters 1–4 and Sections 500–507 approved. Section 508 is drafted but **not yet approved**. Sections 509 onward remain to be reviewed.  
 > This document is an adapted working rules manuscript, not an official Upper Deck publication. Where earlier approved wording was not available verbatim, the corresponding sections have been consolidated from the source mechanics and recorded decisions. The approved decisions control over incidental editorial phrasing.
 
 ## How this document is maintained
@@ -21,7 +21,7 @@
 2. [Parts of the Game](#2-parts-of-the-game) — approved
 3. [Card Types](#3-card-types) — approved
 4. [Turn Sequence](#4-turn-sequence) — approved
-5. [Powers, Effects, and Modifiers](#5-powers-effects-and-modifiers) — Sections 500–506 approved; 507 draft
+5. [Powers, Effects, and Modifiers](#5-powers-effects-and-modifiers) — Sections 500–507 approved; 508 draft
 6. [Terminology and design decisions](#terminology-and-design-decisions)
 7. [Review log](#review-log)
 
@@ -571,7 +571,7 @@ Drawing occurs on the first turn as on later turns. Inability to draw from an em
 
 # 5. Powers, Effects, and Modifiers
 
-**Chapter status: IN PROGRESS.** Sections **500–506** approved. Section **507** is included below as an unapproved draft and remains the next decision point.
+**Chapter status: IN PROGRESS.** Sections **500–507** approved. Section **508** is included below as an unapproved draft and remains the next decision point.
 
 ## 500. Powers
 
@@ -785,9 +785,9 @@ Continue clockwise, repeating this procedure for each player with waiting Trigge
 
 **No playing cost.** A Triggered Effect is not played by a player and cannot require a payment during announcement merely because it followed portions of the Section 505 announcement procedure.
 
-## 507. Game-Based Effects — DRAFT, NOT YET APPROVED
+## 507. Game-Based Effects
 
-> **Review checkpoint:** Adapted from Section 507 of the *Vs. System TCG Comprehensive Rules*, version 1.7 (November 13, 2005), printed pp. 34–35 / PDF pages 34–35. Preserves 507.1 and 507.1a–c and adapts the approved **Matrix**, **Action Power**, **Character**, **Revival Phase**, and related terminology. Awaiting approval.
+**Approval status: APPROVED.** All three original Game-Based Effects (Draw Phase, Power-Up, and Reinforcement), their timing, costs, and Matrix interactions are preserved.
 
 **507.1** **Game-Based Effects** are effects permitted or required by the rules of the game that are placed on the **Matrix**.
 
@@ -823,14 +823,73 @@ Because the effect grants Reinforcement **"this attack,"** the duration-based re
 - **Power-Up:** During an Attack Substep, a player controlling an attacking or defending Character named *Luke Skywalker* can discard a Character card **also named Luke Skywalker** as the cost to play the Power-Up Game-Based Effect. The Character becomes powered-up on resolution. Under the original Rule 707.4, this gives **+1 ATK and +1 DEF this attack**, and multiple Power-Ups accumulate. These Power-Up details remain subject to the formal review of Rule 707.4.
 - **Reinforcement:** During an Attack Substep, an eligible **Ready** Character in the Support Row that is **adjacent** to the defender and shares **at least one team affiliation** with it may be exhausted as the cost of playing the Reinforcement effect. On resolution, the defender has Reinforcement this attack. The underlying effect of Reinforcement on Breakthrough is described in Rule 701.10b and will be reviewed in Chapter 7.
 
+## 508. Resolving Effects — DRAFT, NOT YET APPROVED
+
+> **Review checkpoint:** Adapted from Rules 508.1–508.3d of the November 13, 2005 *Vs. System TCG Comprehensive Rules*, version 1.7, PDF pages 35–37. All source mechanics are retained. **Matrix**, **Gear**, **Locale**, **Asset**, **Recovery Bay**, and other previously approved terminology are used. Awaiting approval.
+
+### 508.1 Resolving the Matrix
+
+**508.1** Each time all players **pass Priority consecutively**, the effect **most recently added** to the **Matrix** resolves. If the Matrix was already empty, the game advances under Rule 400.7 instead.
+
+Taking any action, whether or not it uses the Matrix, is different from passing Priority and interrupts consecutive passes, except as described below.
+
+**508.1a** An illegal action that is **reversed**—for example, an illegal attempt to flip a Locale or play a power—is treated as though it did not occur. It does not interrupt consecutive passes.
+
+**508.1b** Revealing a face-down **Asset** does not interrupt consecutive passes. Taking an action while the Asset is revealed, including using a power on it, **does** interrupt consecutive passes.
+
+### 508.2 Resolving an Effect That Generates Modifiers
+
+**508.2** Resolve an effect that generates one or more modifiers by completing the following steps in order.
+
+**508.2a — Check Targets.** If the effect specifies targets, check whether each target is still legal. If **all** targets are illegal, **negate the entire effect** (Section 509). If **at least one** target remains legal, continue resolving.
+
+**508.2b — Process Text and Make Choices.** Process the effect's text **in the order written**. Later sentences can modify earlier ones. If the effect instructs a player to take an action, **that instructed player** makes any choices for the action that were not already made when the effect was played.
+
+**508.2c — Resolve as Much as Possible.** Attempt to resolve **as much of the effect as possible**. Illegal targets are not affected by the effect and do not carry out any instructed actions. If part of the effect is impossible, perform the portions that are possible.
+
+**508.2d — Check Current Information.** When an effect needs information about the game state or an object, obtain that information **as the effect resolves**.
+
+**508.2e — Last Known Information.** If an effect needs particular information about an object that has left the zone it occupied when the effect was added to the Matrix, use that object's **last known information from that zone**.
+
+*Example (hypothetical):* A Shift requires exhausting a Reach Character as an additional cost and causes an opponent to lose Endurance equal to that Character's Recruit Cost. The Character had Recruit Cost 3 but was returned to its owner's Hand before the Shift resolved. The Shift uses the Character's last known Recruit Cost from its previous zone: **3**.
+
+**508.2f — "Otherwise" Clauses.** An effect containing **"otherwise"** checks its stated condition **as it resolves**. If the condition is true, apply the portion for the true condition and **not** the "otherwise" portion. If the condition is false, apply **only** the "otherwise" portion.
+
+**508.2g — Different Durations.** If an effect creates portions with **different durations**, create a **separate modifier for each portion**. One modifier cannot have more than one duration.
+
+**508.2h — Finish Resolution.** After the preceding steps are completed, the effect creates its modifier or modifiers and is **removed from the Matrix** because resolution is complete. The **Primary Player** then receives Priority.
+
+### 508.3 Resolving Recruit Effects
+
+**508.3** Resolve a recruit effect by completing the following steps in order.
+
+**508.3a — Check Targets.** If the recruit effect specifies targets or recruits **Gear**, check the legality of the targets. If **all** targets are illegal, negate the effect (Section 509). Otherwise continue.
+
+**508.3b — Check Uniqueness.** Check the **Unique** rule, taking into account any powers of the recruited card that can change whether it is Unique (Section 705).
+
+**508.3c — Enter Play.** The recruited card leaves the Matrix, enters play, and becomes an **object**. Recruited **Gear** enters play attached to the target of its recruit effect.
+
+The new in-play object's **Continuous Powers** are active. Applicable continuous modifiers—including those arising from its own powers—can immediately affect it.
+
+Powers that trigger when this object enters play **trigger**, taking those continuous modifiers into account as appropriate, but their resulting triggered effects are **not yet added** to the Matrix.
+
+**508.3d — Finish Recruitment.** The recruit effect is removed from the Matrix because it has finished resolving. All triggered effects waiting to be added are then added to the Matrix (Section 506). The **Primary Player** receives Priority.
+
+### Examples — illustrative only
+
+**Partially illegal targets:** An effect targeting two Characters reaches resolution with one target legal and one illegal. It can still resolve for the **legal** target; the illegal target is ignored. If **both** targets are illegal, the entire effect is negated.
+
+**Recruiting Gear:** A recruited personal starship represented by Gear enters play **attached to a legal target Character** when its recruit effect resolves. If the target has become illegal, the recruit effect is negated under Rule 508.3a.
+
+**Entering-play triggers:** A newly recruited Character's continuous bonus may affect that Character immediately, including for determining whether its enter-play powers trigger. Those triggered effects wait until after the recruit effect is removed from the Matrix before being added.
+
 ## Remaining Chapter 5 sections — not yet approved
 
-The original November 13, 2005 rules list these remaining sections. Section 507 has been drafted above but is **not approved**. The others still require detailed review; none of these entries constitutes an approved rule:
+The original November 13, 2005 rules list these remaining sections. Section 508 has been drafted above but is **not approved**. The others still require detailed review; none of these entries constitutes an approved rule:
 
 | Section | Source subject | Status |
 |---|---|---|
-| 507 | Game-Based Effects | Draft — awaiting approval |
-| 508 | Resolving Effects | Not reviewed |
+| 508 | Resolving Effects | Draft — awaiting approval |
 | 509 | Negating Effects | Not reviewed |
 | 510 | Flipping Locations (to be adapted as Locales) | Not reviewed |
 | 511 | Types of Modifiers | Not reviewed |
@@ -909,7 +968,7 @@ Chapters 6 (Attacking) and 7 (Additional Rules) also remain to be reviewed in de
 - The name and detailed implementation of the original **Cosmic** Charge keyword (original Rule 707.8).
 - Specific Star Wars teams, versions, Character statistics, Gear cards, and capital-ship Locale card designs.
 - Exact rulings involving Concealed, Concealed—Optional, and other keywords when Chapter 7 is reviewed.
-- All unapproved Chapters 5–7 sections, beginning with Rule 507.
+- All unapproved Chapters 5–7 sections, beginning with Rule 508.
 
 ---
 
@@ -928,7 +987,8 @@ Chapters 6 (Attacking) and 7 (Additional Rules) also remain to be reviewed in de
 | 504 | Effects approved; preserve all original mechanics | Approved |
 | 505 | Playing Effects approved; preserve all original mechanics | Approved |
 | 506 | Triggered Effects approved; preserve all original mechanics | Approved |
-| 507 | Game-Based Effects drafted; awaiting approval | **Pending** |
+| 507 | Game-Based Effects approved; all three original effects preserved | Approved |
+| 508 | Resolving Effects drafted; awaiting approval | **Pending** |
 
-**Next review:** Section **507 — Game-Based Effects**. After approval, update that section's status here and proceed to **508 — Resolving Effects**. Continue updating this same Markdown file.
+**Next review:** Section **508 — Resolving Effects**. After approval, update that section's status here and proceed to **509 — Negating Effects**. Continue updating this same Markdown file.
 
